@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612291924` · `12.2 MB` · Diperbarui `2026-12-29 19:26 WIB`)  
-> **SHA-256 Launcher:** `bb58a5999c634916b62c42d56386cbebef88df3ccf37dc746da1c4ee725cd0e5` (`bb58a5999c634916...`)  
-> **Catatan Update (ID):** Auto-zoom minimap TrackMaps.bin langsung ke rute balapan aktif (hingga 4.5x zoom) serta penempatan tengah potret rival Blacklist dengan rasio aspek 1:1 tanpa gepeng di Hub [F2], Room Lobby, dan 3-Race Cup.  
-> **Changelog (EN):** Auto-zoomed TrackMaps.bin minimaps directly onto active race routes (up to 4.5x zoom) and centered un-squished Blacklist rival cutouts across Hub [F2], Room Lobby, and 3-Race Cup.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292242` · `12.3 MB` · Diperbarui `2026-12-29 22:47 WIB`)  
+> **SHA-256 Launcher:** `afb1ab7991457c5488380f4ef031c3eabf8cd0494bde526bad935a5e115e5f0b` (`afb1ab7991457c54...`)  
+> **Catatan Update (ID):** Intermission 10s sebelum Race 1 Ranked, hapus layar Polaroid post-race di semua mode online, fix crash bMemoryPool saat balapan, akurasi garis finish, kurva RP baru + Bronze 0.20x, mode Ranked 2P Duel 50 RP, sinkronisasi crash/reconnect Cup, dan pop-up update otomatis Launcher.  
+> **Changelog (EN):** 10s pre-race Ranked Cup intermission, removed post-race Polaroid in all online races, bMemoryPool race crash fix, accurate finish-line trigger, balanced RP curve + Bronze 0.20x dampening, 2P Ranked Duel 50 RP stake, crash/reconnect Cup sync, and automatic Launcher update modal.
 
 ---
 
@@ -14,13 +14,13 @@ Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) da
 | Jenis Pengguna | File Unduhan | Ukuran | Keterangan |
 | :--- | :--- | :--- | :--- |
 | **Pemain Baru (Download Pertama)** | [**BalapLiar-FirstTime-Pack.zip**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/download/assets-pack/BalapLiar-FirstTime-Pack.zip) | `~64 MB` | Berisi **Launcher + `sunset_pack.zip` + Panduan Radmin**. Ekstrak ke folder game BLID 1.3. |
-| **Sudah Punya Game & SunSet (Update Manual)** | [**Balap.Liar.Online.Launcher.exe**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/latest/download/Balap.Liar.Online.Launcher.exe) | `~12.2 MB` | Hanya file Launcher (`.exe`), tidak perlu unduh ulang SunSet atau `.rar` game. |
+| **Sudah Punya Game & SunSet (Update Manual)** | [**Balap.Liar.Online.Launcher.exe**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/latest/download/Balap.Liar.Online.Launcher.exe) | `~12.3 MB` | Hanya file Launcher (`.exe`), tidak perlu unduh ulang SunSet atau `.rar` game. |
 | **Paket Grafis SunSet Terpisah (Opsional)** | [**sunset_pack.zip**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/download/assets-pack/sunset_pack.zip) | `~53 MB` | Letakkan di samping Launcher jika ingin menyalakan **Mod SunSet -> On** secara offline. |
 
 ### Sudah Punya Launcher? Tidak Perlu Download Manual!
 1. Buka **Balap Liar Online Launcher** seperti biasa.
 2. Launcher otomatis memeriksa rilis terbaru (`latest.json`) setiap kali dibuka, atau klik tombol **Update** di sidebar kiri bawah.
-3. Klik **Update & Restart**: Launcher hanya mengunduh file `.exe` (`~12.2 MB`), memverifikasi **SHA-256**, lalu memperbarui `BalapLiarNative.asi` & `BalapLiarOnline.dll` saat klik **Main Online**.
+3. Klik **Update & Restart**: Launcher hanya mengunduh file `.exe` (`~12.3 MB`), memverifikasi **SHA-256**, lalu memperbarui `BalapLiarNative.asi` & `BalapLiarOnline.dll` saat klik **Main Online**.
 4. **Mod SunSet, konfigurasi, akun login, dan Save Game (`BLID-ONLINE-SAVE`) 100% aman dan tidak tersentuh.**
 
 ---
