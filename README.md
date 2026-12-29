@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292302` · `12.3 MB` · Diperbarui `2026-12-29 23:04 WIB`)  
-> **SHA-256 Launcher:** `34b6f386cf019826784763cfc7d8f107f65014d8f36e51e17e2f09b6c6177d61` (`34b6f386cf019826...`)  
-> **Catatan Update (ID):** Fix bug stuck 99% setelah garis finish (HookShowPostRace kini langsung mengirim finish resmi ke server sebelum keluar ke Free Roam) dan perbaikan banner Reconnect Cup agar tidak muncul palsu setelah selesai balapan.  
-> **Changelog (EN):** Fixed 99% stuck after crossing finish line (HookShowPostRace now queues official finish report before exiting to Free Roam) and prevented false Cup Reconnected banner after normal race finishes.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292351` · `12.3 MB` · Diperbarui `2026-12-29 23:53 WIB`)  
+> **SHA-256 Launcher:** `be16331c3bd0bf1f18f83baed9f1e033f10dc5a41c201babeba60c404561630d` (`be16331c3bd0bf1f...`)  
+> **Catatan Update (ID):** Tambah radar diri sendiri dan semua pemain online di World Map [M], layar Match Found Ranked Roster dengan Icon Rank sebelum Intermission 3 trek, penyesuaian reward Casual (- +/DNF) & Ranked (- +/DNF), serta tab bonus persentase reward di Panel Admin Web.  
+> **Changelog (EN):** Added live self and online player markers on World Map [M], Ranked Match Found Roster screen with Rank Icons before 3-track intermission, updated Casual (- +/DNF) & Ranked (- +/DNF) cash rewards, and 2-tab Admin Web reward bonus multiplier.
 
 ---
 
