@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612290723` · `11.1 MB` · Diperbarui `2026-12-29 07:27 WIB`)  
-> **SHA-256 Launcher:** `b410a0b747a4619f2d19c8fbcbde65536392733e7309d6abd3bf53c6397348e4` (`b410a0b747a4619f...`)  
-> **Catatan Update (ID):** Rilis perdana Auto-Update Launcher (Smart Check Version, Progress Bar, Anti-Downgrade, HUD GTA V, Chat Kiri Tengah & Esports Cup).  
-> **Changelog (EN):** Initial Auto-Update Launcher release (Smart Check Version, Progress Bar, Anti-Downgrade, GTA V HUD, Middle-Left Chat & Esports Cup).
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612290736` · `11.1 MB` · Diperbarui `2026-12-29 07:39 WIB`)  
+> **SHA-256 Launcher:** `ef68f35054f3b8f254752c220f8e07cc84ed89562de4a323870bfc345dc6c216` (`ef68f35054f3b8f2...`)  
+> **Catatan Update (ID):** Optimasi HUD & chat in-game, peningkatan Ranked Cup, auto-update Launcher, serta unduhan SunSet otomatis.  
+> **Changelog (EN):** In-game HUD & chat optimization, Ranked Cup improvements, Launcher auto-update, and automatic SunSet download.
 
 ---
 
