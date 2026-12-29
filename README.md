@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292242` · `12.3 MB` · Diperbarui `2026-12-29 22:47 WIB`)  
-> **SHA-256 Launcher:** `afb1ab7991457c5488380f4ef031c3eabf8cd0494bde526bad935a5e115e5f0b` (`afb1ab7991457c54...`)  
-> **Catatan Update (ID):** Intermission 10s sebelum Race 1 Ranked, hapus layar Polaroid post-race di semua mode online, fix crash bMemoryPool saat balapan, akurasi garis finish, kurva RP baru + Bronze 0.20x, mode Ranked 2P Duel 50 RP, sinkronisasi crash/reconnect Cup, dan pop-up update otomatis Launcher.  
-> **Changelog (EN):** 10s pre-race Ranked Cup intermission, removed post-race Polaroid in all online races, bMemoryPool race crash fix, accurate finish-line trigger, balanced RP curve + Bronze 0.20x dampening, 2P Ranked Duel 50 RP stake, crash/reconnect Cup sync, and automatic Launcher update modal.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292302` · `12.3 MB` · Diperbarui `2026-12-29 23:04 WIB`)  
+> **SHA-256 Launcher:** `34b6f386cf019826784763cfc7d8f107f65014d8f36e51e17e2f09b6c6177d61` (`34b6f386cf019826...`)  
+> **Catatan Update (ID):** Fix bug stuck 99% setelah garis finish (HookShowPostRace kini langsung mengirim finish resmi ke server sebelum keluar ke Free Roam) dan perbaikan banner Reconnect Cup agar tidak muncul palsu setelah selesai balapan.  
+> **Changelog (EN):** Fixed 99% stuck after crossing finish line (HookShowPostRace now queues official finish report before exiting to Free Roam) and prevented false Cup Reconnected banner after normal race finishes.
 
 ---
 
