@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612291915` · `12.2 MB` · Diperbarui `2026-12-29 19:17 WIB`)  
-> **SHA-256 Launcher:** `ff94386a57b89d93644378fab987cc6f89da202074e315fd23ef28cd250edf26` (`ff94386a57b89d93...`)  
-> **Catatan Update (ID):** Perbaikan minimap trek menggunakan peta pilihan balapan asli TrackMaps.bin (129/129), potret Blacklist murni dengan 3 wallpaper distrik Most Wanted (Rosewood, Camden Beach, Downtown Rockport), proteksi 2 lapis tombol ESC agar tidak membuka Pause Menu, serta penyempurnaan tata letak Hub [F2].  
-> **Changelog (EN):** Fixed track minimaps using authentic TrackMaps.bin race-select maps (129/129), clean Blacklist character cutouts over 3 Most Wanted district wallpapers (Rosewood, Camden Beach, Downtown Rockport), 2-layer ESC guard preventing Pause Menu leaks, and Hub [F2] layout polish.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612291924` · `12.2 MB` · Diperbarui `2026-12-29 19:26 WIB`)  
+> **SHA-256 Launcher:** `bb58a5999c634916b62c42d56386cbebef88df3ccf37dc746da1c4ee725cd0e5` (`bb58a5999c634916...`)  
+> **Catatan Update (ID):** Auto-zoom minimap TrackMaps.bin langsung ke rute balapan aktif (hingga 4.5x zoom) serta penempatan tengah potret rival Blacklist dengan rasio aspek 1:1 tanpa gepeng di Hub [F2], Room Lobby, dan 3-Race Cup.  
+> **Changelog (EN):** Auto-zoomed TrackMaps.bin minimaps directly onto active race routes (up to 4.5x zoom) and centered un-squished Blacklist rival cutouts across Hub [F2], Room Lobby, and 3-Race Cup.
 
 ---
 
