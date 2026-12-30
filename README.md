@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612310013` · `12.4 MB` · Diperbarui `2026-12-31 00:15 WIB`)  
-> **SHA-256 Launcher:** `7c33ccf0460d757b464f82898af68b83d039f25df72383c713854ce3ad42ddba` (`7c33ccf0460d757b...`)  
-> **Catatan Update (ID):** Tampilkan preview minimap BL #16-#30 di menu [B] -> Race Events, fix Custom Lap Circuit VLT NumLaps agar finish ikut jumlah lap custom, dan perbaiki Cloud Save Live Auto-Sync (login web tidak lagi memutus upload save Launcher).  
-> **Changelog (EN):** Show zoomed BL #16-#30 track map preview in [B] -> Race Events, patch VLT NumLaps so circuit race finish obeys custom lap count (1-10), and fix Cloud Save live auto-sync so web login never breaks Launcher save uploads.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612310019` · `12.4 MB` · Diperbarui `2026-12-31 00:21 WIB`)  
+> **SHA-256 Launcher:** `3148d524c68c75c86d753b17c1dd9ef53cd7eace9f097326a661d69a1772a686` (`3148d524c68c75c8...`)  
+> **Catatan Update (ID):** Fix preview minimap double pada track asli (21.1.1 / 21.2.1 / 21.2.2) di [B] -> Race Events dan rapikan posisi kotak minimap agar tidak menimpa teks 1/12.  
+> **Changelog (EN):** Fix duplicate TrackMap overlay on native Black Edition tracks (21.1.1 / 21.2.1 / 21.2.2) in [B] -> Race Events and shift map preview frame right so it never overlaps the 1/12 counter.
 
 ---
 
