@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612292351` · `12.3 MB` · Diperbarui `2026-12-29 23:53 WIB`)  
-> **SHA-256 Launcher:** `be16331c3bd0bf1f18f83baed9f1e033f10dc5a41c201babeba60c404561630d` (`be16331c3bd0bf1f...`)  
-> **Catatan Update (ID):** Tambah radar diri sendiri dan semua pemain online di World Map [M], layar Match Found Ranked Roster dengan Icon Rank sebelum Intermission 3 trek, penyesuaian reward Casual (- +/DNF) & Ranked (- +/DNF), serta tab bonus persentase reward di Panel Admin Web.  
-> **Changelog (EN):** Added live self and online player markers on World Map [M], Ranked Match Found Roster screen with Rank Icons before 3-track intermission, updated Casual (- +/DNF) & Ranked (- +/DNF) cash rewards, and 2-tab Admin Web reward bonus multiplier.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302220` · `12.3 MB` · Diperbarui `2026-12-30 22:23 WIB`)  
+> **SHA-256 Launcher:** `1b5d3cb70e6429a5f39fa4e4d071b0985280820d0847b1839dabd63b15015c8a` (`1b5d3cb70e6429a5...`)  
+> **Catatan Update (ID):** 171 Track Expansion Online (BL #16-30 + NFS World Loop), portrait BL #16-30, fix kamera & audio Spectator, sistem kunci mobil Level/Rank/Donatur + Event Mode & View-As Admin, Waiting Card DNF 30s, pilih Lap Circuit, hapus F3 Trap.  
+> **Changelog (EN):** 171 Online Track Expansion (BL #16-30 + NFS World Loop), BL #16-30 portraits, Spectator all-camera anti-shake + engine audio, Level/Rank/Donatur car locks + Event Mode & Admin View-As, 30s DNF Waiting Card, Circuit lap selector, removed F3 Trap.
 
 ---
 
