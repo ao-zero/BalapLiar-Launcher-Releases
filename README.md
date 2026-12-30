@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302317` · `12.4 MB` · Diperbarui `2026-12-30 23:19 WIB`)  
-> **SHA-256 Launcher:** `160d2ab0c8019824fe7a26d4c5adb0f1cbc5033f00f55c57252c4f687c40a492` (`160d2ab0c8019824...`)  
-> **Catatan Update (ID):** Fix ikon ganda World Map [M], perbaiki ukuran portrait BL #16-30 di menu [B], fix 5 gambar BL rusak (A8R8G8B8), fix radar minimap in-game 168 track + zoom preview minimap, dan tambah halaman Credits di Launcher & Website.  
-> **Changelog (EN):** Fix duplicate self icon on World Map [M], fix BL #16-30 portrait size in [B] menu, fix 5 corrupted BL portraits (A8R8G8B8), fix 168 Track Expansion in-game radar minimaps + tight-zoomed preview minimaps, and add Credits to Launcher & Website.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302342` · `12.4 MB` · Diperbarui `2026-12-30 23:44 WIB`)  
+> **SHA-256 Launcher:** `5f522308276383700c7371e8500cd0b239127172d9a24120ca9c16d4e7737c66` (`5f52230827638370...`)  
+> **Catatan Update (ID):** Fix ukuran foto Blacklist #16-#30 di menu [B], buka daftar Race Events BL #16-#30 di menu [B], dan perbaiki Custom Lap Circuit (1-10) agar finish dan progress % mengikuti jumlah lap custom.  
+> **Changelog (EN):** Fix oversized Blacklist #16-#30 portraits in [B] menu, unlock BL #16-#30 Race Events list in [B] menu, and fix Custom Circuit Lap count (1-10) across race finish and progress %.
 
 ---
 
