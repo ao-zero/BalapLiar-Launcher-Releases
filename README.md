@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302220` · `12.3 MB` · Diperbarui `2026-12-30 22:23 WIB`)  
-> **SHA-256 Launcher:** `1b5d3cb70e6429a5f39fa4e4d071b0985280820d0847b1839dabd63b15015c8a` (`1b5d3cb70e6429a5...`)  
-> **Catatan Update (ID):** 171 Track Expansion Online (BL #16-30 + NFS World Loop), portrait BL #16-30, fix kamera & audio Spectator, sistem kunci mobil Level/Rank/Donatur + Event Mode & View-As Admin, Waiting Card DNF 30s, pilih Lap Circuit, hapus F3 Trap.  
-> **Changelog (EN):** 171 Online Track Expansion (BL #16-30 + NFS World Loop), BL #16-30 portraits, Spectator all-camera anti-shake + engine audio, Level/Rank/Donatur car locks + Event Mode & Admin View-As, 30s DNF Waiting Card, Circuit lap selector, removed F3 Trap.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302228` · `12.3 MB` · Diperbarui `2026-12-30 22:30 WIB`)  
+> **SHA-256 Launcher:** `39d73eb994385c00f6b725c78f02012021cf1c085e119d41d2999fdfa11773f9` (`39d73eb994385c00...`)  
+> **Catatan Update (ID):** Fix verifikasi integritas GLOBAL/gameplay.bin saat Online TrackPack aktif (cek gameplay_offline.bin + auto-restore jika batal).  
+> **Changelog (EN):** Fix GLOBAL/gameplay.bin integrity check when Online TrackPack is active (verify gameplay_offline.bin + auto-restore on abort).
 
 ---
 
