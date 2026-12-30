@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302228` · `12.3 MB` · Diperbarui `2026-12-30 22:30 WIB`)  
-> **SHA-256 Launcher:** `39d73eb994385c00f6b725c78f02012021cf1c085e119d41d2999fdfa11773f9` (`39d73eb994385c00...`)  
-> **Catatan Update (ID):** Fix verifikasi integritas GLOBAL/gameplay.bin saat Online TrackPack aktif (cek gameplay_offline.bin + auto-restore jika batal).  
-> **Changelog (EN):** Fix GLOBAL/gameplay.bin integrity check when Online TrackPack is active (verify gameplay_offline.bin + auto-restore on abort).
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612302236` · `12.3 MB` · Diperbarui `2026-12-30 22:38 WIB`)  
+> **SHA-256 Launcher:** `b1336293325cd2c9421a9c87d22847643cd62b1d4e50abaa531b8069b674552c` (`b1336293325cd2c9...`)  
+> **Catatan Update (ID):** Fix stuck loading screen Online TrackPack: sinkronkan GLOBAL/gameplay.lzc dengan gameplay_online.bin + bersihkan log WinError 64 di server.  
+> **Changelog (EN):** Fix Online TrackPack loading freeze: sync GLOBAL/gameplay.lzc with gameplay_online.bin + silence benign WinError 64 server log.
 
 ---
 
