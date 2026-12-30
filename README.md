@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612310019` · `12.4 MB` · Diperbarui `2026-12-31 00:21 WIB`)  
-> **SHA-256 Launcher:** `3148d524c68c75c86d753b17c1dd9ef53cd7eace9f097326a661d69a1772a686` (`3148d524c68c75c8...`)  
-> **Catatan Update (ID):** Fix preview minimap double pada track asli (21.1.1 / 21.2.1 / 21.2.2) di [B] -> Race Events dan rapikan posisi kotak minimap agar tidak menimpa teks 1/12.  
-> **Changelog (EN):** Fix duplicate TrackMap overlay on native Black Edition tracks (21.1.1 / 21.2.1 / 21.2.2) in [B] -> Race Events and shift map preview frame right so it never overlaps the 1/12 counter.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612310032` · `12.4 MB` · Diperbarui `2026-12-31 00:34 WIB`)  
+> **SHA-256 Launcher:** `845d1f2dca6cda905abd81a355588c58f101cfe3e20764b833340750d29dc448` (`845d1f2dca6cda90...`)  
+> **Catatan Update (ID):** Sembunyikan preview minimap otomatis saat dialog konfirmasi muncul, tampilkan preview minimap BL #16-#30 di Safehouse Race Events, dan seragamkan skor akhir balapan tunggal dengan gaya kartu podium Esports Cup.  
+> **Changelog (EN):** Auto-hide Race Events track map preview behind confirmation dialogs, show BL #16-#30 track map preview inside Safehouse Race Events, and unify single-race finish standings with Esports Cup podium cards.
 
 ---
 
