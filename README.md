@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312255` · `12.4 MB` · Diperbarui `2026-12-31 22:58 WIB`)  
-> **SHA-256 Launcher:** `dd916f383bdc95c82f1e7dd058e69fb025a84f46283493059da2126a6bcfa6da` (`dd916f383bdc95c8...`)  
-> **Catatan Update (ID):** Pulihkan minimap custom BL 16-30 di [B] -> Race Events, hilangkan tulisan HUD_TOO_SLOW khusus Online, haluskan fade-in & penutupan instan ikon World Map [M], serta Anti-Cheat Trainer lengkap (netralkan Unlimited N2O, Always Win, SpeedBooster, Speedbreaker, No Collision, Speed Inject, dan deteksi jendela Trainer dengan Zero Auto-Ban)  
-> **Changelog (EN):** Restored BL 16-30 custom minimap in [B] -> Race Events, suppressed HUD_TOO_SLOW online-only, smoothed World Map [M] intro fade & instant DirectInput exit, and added full Trainer Anti-Cheat (auto-neutralizes Unlimited N2O, Always Win, SpeedBooster, Speedbreaker, No Collision, Velocity Inject, and Trainer window detection with Zero Auto-Ban)
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312344` · `12.4 MB` · Diperbarui `2026-12-31 23:47 WIB`)  
+> **SHA-256 Launcher:** `365a5c706a469c264132b70757ca7e286690190c56ec3f1cacbfa512de496202` (`365a5c706a469c26...`)  
+> **Catatan Update (ID):** Perbaikan penuh HUD_TOO_SLOW khusus Online (hook core SearchForString 0x0056BB80) dan upgrade Anti-Cheat Universal 4 Lapis (Whole-.text 4.55MB integrity, deteksi cepat 500ms window/proses/DLL trainer, guard 50ms F8 Car Punch/Speed/Teleport, clock speedhack guard, serta popup Anti-Cheat topmost yang force-close game saat klik OK, tetap Zero Auto-Ban).  
+> **Changelog (EN):** Full Online-only HUD_TOO_SLOW fix (core SearchForString 0x0056BB80 hook) and 4-layer Universal Anti-Cheat upgrade (4.55MB whole-.text integrity, fast 500ms trainer window/process/DLL scan, 50ms Car Punch/Speed/Teleport guard, clock speedhack guard, and topmost Anti-Cheat alert that force-closes the game on OK, keeping Zero Auto-Ban).
 
 ---
 
