@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312344` · `12.4 MB` · Diperbarui `2026-12-31 23:47 WIB`)  
-> **SHA-256 Launcher:** `365a5c706a469c264132b70757ca7e286690190c56ec3f1cacbfa512de496202` (`365a5c706a469c26...`)  
-> **Catatan Update (ID):** Perbaikan penuh HUD_TOO_SLOW khusus Online (hook core SearchForString 0x0056BB80) dan upgrade Anti-Cheat Universal 4 Lapis (Whole-.text 4.55MB integrity, deteksi cepat 500ms window/proses/DLL trainer, guard 50ms F8 Car Punch/Speed/Teleport, clock speedhack guard, serta popup Anti-Cheat topmost yang force-close game saat klik OK, tetap Zero Auto-Ban).  
-> **Changelog (EN):** Full Online-only HUD_TOO_SLOW fix (core SearchForString 0x0056BB80 hook) and 4-layer Universal Anti-Cheat upgrade (4.55MB whole-.text integrity, fast 500ms trainer window/process/DLL scan, 50ms Car Punch/Speed/Teleport guard, clock speedhack guard, and topmost Anti-Cheat alert that force-closes the game on OK, keeping Zero Auto-Ban).
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701010006` · `12.4 MB` · Diperbarui `2027-01-01 00:09 WIB`)  
+> **SHA-256 Launcher:** `fe6ce70b115977e2731010fd8c19b5d2041b010572c4b7632b903172860b0a7b` (`fe6ce70b115977e2...`)  
+> **Catatan Update (ID):** Popup Anti-Cheat kini tampil murni di dalam game (DirectX 9, tanpa jendela OS baru) dan klik OK/ENTER langsung menutup game; ditambah Strict Game-Dir Module Whitelist (blokir RockportToolKit.asi, VerbleHack, MWHook, dan mod/ASI asing apa pun), deteksi POiZN/Racer_S/MegaTrainer, serta guard Flip/NoClip/Teleport.  
+> **Changelog (EN):** Pure in-game DirectX 9 Anti-Cheat modal (no external OS window) with instant game force-close on OK/ENTER; added strict game-directory module whitelist (blocks RockportToolKit.asi, VerbleHack, MWHook, and any unauthorized ASI/DLL), POiZN/Racer_S/MegaTrainer detection, and Flip/NoClip/Teleport guard.
 
 ---
 
