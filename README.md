@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312216` · `12.4 MB` · Diperbarui `2026-12-31 22:18 WIB`)  
-> **SHA-256 Launcher:** `087a135e626099864fcd881b2c43880d032da12192ffb420040380bcd2118cee` (`087a135e62609986...`)  
-> **Catatan Update (ID):** Perbaikan auto-update kolom Ganti Nickname saat ganti akun di Launcher, posisi ikon player lain di World Map [M] kini presisi di semua zoom (1x/1.5x/2x/3x, sinkron HUDScale 0.92), serta penutupan instan tanpa delay untuk ikon World Map & minimap custom BL 16-30  
-> **Changelog (EN):** Fixed Launcher Change Nickname field auto-refresh on account switch, exact World Map [M] player marker projection across all zooms (1x/1.5x/2x/3x, synced with HUDScale 0.92), and instant Frame-0 dismissal for World Map markers & BL 16-30 custom track minimap
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312255` · `12.4 MB` · Diperbarui `2026-12-31 22:58 WIB`)  
+> **SHA-256 Launcher:** `dd916f383bdc95c82f1e7dd058e69fb025a84f46283493059da2126a6bcfa6da` (`dd916f383bdc95c8...`)  
+> **Catatan Update (ID):** Pulihkan minimap custom BL 16-30 di [B] -> Race Events, hilangkan tulisan HUD_TOO_SLOW khusus Online, haluskan fade-in & penutupan instan ikon World Map [M], serta Anti-Cheat Trainer lengkap (netralkan Unlimited N2O, Always Win, SpeedBooster, Speedbreaker, No Collision, Speed Inject, dan deteksi jendela Trainer dengan Zero Auto-Ban)  
+> **Changelog (EN):** Restored BL 16-30 custom minimap in [B] -> Race Events, suppressed HUD_TOO_SLOW online-only, smoothed World Map [M] intro fade & instant DirectInput exit, and added full Trainer Anti-Cheat (auto-neutralizes Unlimited N2O, Always Win, SpeedBooster, Speedbreaker, No Collision, Velocity Inject, and Trainer window detection with Zero Auto-Ban)
 
 ---
 
