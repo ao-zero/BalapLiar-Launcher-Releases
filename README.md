@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312121` · `12.4 MB` · Diperbarui `2026-12-31 21:23 WIB`)  
-> **SHA-256 Launcher:** `c844345dccc90f62f83a9622a372e87644cc14c4ae55a25cc7665d0ce4c2d78b` (`c844345dccc90f62...`)  
-> **Catatan Update (ID):** Urutan Blacklist 1-30 di Hub [F2] kini urut, hilangkan tanda centang di Race Events & Blacklist 1-30, serta minimap custom BL 16-30 langsung hilang serempak saat keluar menu  
-> **Changelog (EN):** Fixed ascending Blacklist 1-30 order in [F2] Hub, removed checkmarks on Race Events & Blacklist 1-30, and synced instant exit for BL 16-30 custom track minimap preview
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312216` · `12.4 MB` · Diperbarui `2026-12-31 22:18 WIB`)  
+> **SHA-256 Launcher:** `087a135e626099864fcd881b2c43880d032da12192ffb420040380bcd2118cee` (`087a135e62609986...`)  
+> **Catatan Update (ID):** Perbaikan auto-update kolom Ganti Nickname saat ganti akun di Launcher, posisi ikon player lain di World Map [M] kini presisi di semua zoom (1x/1.5x/2x/3x, sinkron HUDScale 0.92), serta penutupan instan tanpa delay untuk ikon World Map & minimap custom BL 16-30  
+> **Changelog (EN):** Fixed Launcher Change Nickname field auto-refresh on account switch, exact World Map [M] player marker projection across all zooms (1x/1.5x/2x/3x, synced with HUDScale 0.92), and instant Frame-0 dismissal for World Map markers & BL 16-30 custom track minimap
 
 ---
 
