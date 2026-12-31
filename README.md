@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312037` · `12.4 MB` · Diperbarui `2026-12-31 20:40 WIB`)  
-> **SHA-256 Launcher:** `8aae0a1fb4ebc951e4c46017db41482d6742cd4b862170f9917cb0ef191c5a74` (`8aae0a1fb4ebc951...`)  
-> **Catatan Update (ID):** Role TEAM baru, label Game Master (GM), hapus Top Speed (Speedtrap tetap aktif), perbaikan chat web & scroll 132 syarat mobil, terjemahan penuh ID/EN Launcher & English_EN.bin  
-> **Changelog (EN):** New TEAM role, Game Master (GM) label, Top Speed removed (Speedtrap kept), web chat & full 132-car requirements scroll fix, complete ID/EN Launcher & English_EN.bin translation
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202612312121` · `12.4 MB` · Diperbarui `2026-12-31 21:23 WIB`)  
+> **SHA-256 Launcher:** `c844345dccc90f62f83a9622a372e87644cc14c4ae55a25cc7665d0ce4c2d78b` (`c844345dccc90f62...`)  
+> **Catatan Update (ID):** Urutan Blacklist 1-30 di Hub [F2] kini urut, hilangkan tanda centang di Race Events & Blacklist 1-30, serta minimap custom BL 16-30 langsung hilang serempak saat keluar menu  
+> **Changelog (EN):** Fixed ascending Blacklist 1-30 order in [F2] Hub, removed checkmarks on Race Events & Blacklist 1-30, and synced instant exit for BL 16-30 custom track minimap preview
 
 ---
 
