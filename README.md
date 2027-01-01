@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020138` · `12.5 MB` · Diperbarui `2027-01-02 01:47 WIB`)  
-> **SHA-256 Launcher:** `c7b7628735da95abb7e489e8d688f9e5b1330b7884065428734642ddb7c895a6` (`c7b7628735da95ab...`)  
-> **Catatan Update (ID):** Upgrade 128 pemain, Homepage baru + Panel Akun, Integrasi Discord, Anti-Login 2 Device, Kode Redeem (Uang & Suntik Mobil), Chat Room/Cup Privat + Warna Role, DXVK Vulkan 120 FPS + Preset Grafis, dan siap VPS nfsbalapliar.web.id  
-> **Changelog (EN):** 128-player server upgrade, new Homepage + Account Panel, Discord OAuth2, strict 2-device login lock, Redeem Codes (Cash & Car Inject), private Room/Cup chat + role-colored usernames, optional DXVK Vulkan + Graphics Presets, and nfsbalapliar.web.id VPS readiness
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020138` · `12.5 MB` · Diperbarui `2027-01-02 02:07 WIB`)  
+> **SHA-256 Launcher:** `6baa28853fbad8be73b83995715ef73b2a02b693013714623da8e1e7295c664d` (`6baa28853fbad8be...`)  
+> **Catatan Update (ID):** Pindahkan port game resmi VPS Jakarta ke TCP/UDP 7777 agar tembus 100% di semua ISP Indonesia, plus upgrade 128 pemain, Homepage baru, Discord OAuth2, Anti-Login 2 Device, Kode Redeem, dan opsi DXVK Vulkan  
+> **Changelog (EN):** Move official Jakarta VPS game port to TCP/UDP 7777 for universal ISP compatibility, plus 128-player upgrade, new Homepage, Discord OAuth2, 2-device lock, Redeem Codes, and optional DXVK Vulkan
 
 ---
 
