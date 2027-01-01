@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020259` · `12.5 MB` · Diperbarui `2027-01-02 03:03 WIB`)  
-> **SHA-256 Launcher:** `e589adf3ab992aabbb5d80625a593c63a39163eea265d75afd400ec4da4b0e05` (`e589adf3ab992aab...`)  
-> **Catatan Update (ID):** Wajib update: kunci Launcher-Only untuk speed.exe, paksa update build minimum server, perbaikan HTTPS port 443, 100% bahasa Inggris in-game (SMS & HUD) dan Launcher, auto-recheck server, serta pemulihan crash otomatis.  
-> **Changelog (EN):** Mandatory update: Launcher-Only gate for speed.exe, server-side minimum build enforcement, HTTPS port 443 fixes, full English in-game (SMS & HUD) and Launcher sweep, auto-recheck, and crash recovery.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020455` · `12.5 MB` · Diperbarui `2027-01-02 04:59 WIB`)  
+> **SHA-256 Launcher:** `4418702954bf5ac0b076b90522a00433a3b35139b431111a7ec687f1f88e088f` (`4418702954bf5ac0...`)  
+> **Catatan Update (ID):** Perbaikan false-positive Anti-Cheat saat teleport ke grid balapan, dan pelengkapan terjemahan bahasa Inggris tagline Blacklist.  
+> **Changelog (EN):** Fixed Anti-Cheat false positive on race teleport and completed remaining English Blacklist rival taglines.
 
 ---
 
