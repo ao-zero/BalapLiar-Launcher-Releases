@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020138` · `12.5 MB` · Diperbarui `2027-01-02 02:07 WIB`)  
-> **SHA-256 Launcher:** `6baa28853fbad8be73b83995715ef73b2a02b693013714623da8e1e7295c664d` (`6baa28853fbad8be...`)  
-> **Catatan Update (ID):** Pindahkan port game resmi VPS Jakarta ke TCP/UDP 7777 agar tembus 100% di semua ISP Indonesia, plus upgrade 128 pemain, Homepage baru, Discord OAuth2, Anti-Login 2 Device, Kode Redeem, dan opsi DXVK Vulkan  
-> **Changelog (EN):** Move official Jakarta VPS game port to TCP/UDP 7777 for universal ISP compatibility, plus 128-player upgrade, new Homepage, Discord OAuth2, 2-device lock, Redeem Codes, and optional DXVK Vulkan
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020259` · `12.5 MB` · Diperbarui `2027-01-02 03:03 WIB`)  
+> **SHA-256 Launcher:** `e589adf3ab992aabbb5d80625a593c63a39163eea265d75afd400ec4da4b0e05` (`e589adf3ab992aab...`)  
+> **Catatan Update (ID):** Wajib update: kunci Launcher-Only untuk speed.exe, paksa update build minimum server, perbaikan HTTPS port 443, 100% bahasa Inggris in-game (SMS & HUD) dan Launcher, auto-recheck server, serta pemulihan crash otomatis.  
+> **Changelog (EN):** Mandatory update: Launcher-Only gate for speed.exe, server-side minimum build enforcement, HTTPS port 443 fixes, full English in-game (SMS & HUD) and Launcher sweep, auto-recheck, and crash recovery.
 
 ---
 
