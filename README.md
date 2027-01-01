@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020455` · `12.5 MB` · Diperbarui `2027-01-02 04:59 WIB`)  
-> **SHA-256 Launcher:** `4418702954bf5ac0b076b90522a00433a3b35139b431111a7ec687f1f88e088f` (`4418702954bf5ac0...`)  
-> **Catatan Update (ID):** Perbaikan false-positive Anti-Cheat saat teleport ke grid balapan, dan pelengkapan terjemahan bahasa Inggris tagline Blacklist.  
-> **Changelog (EN):** Fixed Anti-Cheat false positive on race teleport and completed remaining English Blacklist rival taglines.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701020506` · `12.8 MB` · Diperbarui `2027-01-02 05:09 WIB`)  
+> **SHA-256 Launcher:** `977ddfec3cc93f2bc8f7c57771a964c6168efb255650ed192cdbad81b10dc648` (`977ddfec3cc93f2b...`)  
+> **Catatan Update (ID):** Tambahan patch otomatis Online-Only untuk potret Blacklist #17 (otomatis kembali ke versi Offline asli saat tutup game atau main Offline).  
+> **Changelog (EN):** Added automatic Online-Only in-place patch for Blacklist #17 portrait (automatically restores original Offline portrait on exit or Offline launch).
 
 ---
 
@@ -14,13 +14,13 @@ Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) da
 | Jenis Pengguna | File Unduhan | Ukuran | Keterangan |
 | :--- | :--- | :--- | :--- |
 | **Pemain Baru (Download Pertama)** | [**BalapLiar-FirstTime-Pack.zip**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/download/assets-pack/BalapLiar-FirstTime-Pack.zip) | `~64 MB` | Berisi **Launcher + `sunset_pack.zip` + Panduan Radmin**. Ekstrak ke folder game BLID 1.3. |
-| **Sudah Punya Game & SunSet (Update Manual)** | [**Balap.Liar.Online.Launcher.exe**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/latest/download/Balap.Liar.Online.Launcher.exe) | `~12.5 MB` | Hanya file Launcher (`.exe`), tidak perlu unduh ulang SunSet atau `.rar` game. |
+| **Sudah Punya Game & SunSet (Update Manual)** | [**Balap.Liar.Online.Launcher.exe**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/latest/download/Balap.Liar.Online.Launcher.exe) | `~12.8 MB` | Hanya file Launcher (`.exe`), tidak perlu unduh ulang SunSet atau `.rar` game. |
 | **Paket Grafis SunSet Terpisah (Opsional)** | [**sunset_pack.zip**](https://github.com/ao-zero/BalapLiar-Launcher-Releases/releases/download/assets-pack/sunset_pack.zip) | `~53 MB` | Letakkan di samping Launcher jika ingin menyalakan **Mod SunSet -> On** secara offline. |
 
 ### Sudah Punya Launcher? Tidak Perlu Download Manual!
 1. Buka **Balap Liar Online Launcher** seperti biasa.
 2. Launcher otomatis memeriksa rilis terbaru (`latest.json`) setiap kali dibuka, atau klik tombol **Update** di sidebar kiri bawah.
-3. Klik **Update & Restart**: Launcher hanya mengunduh file `.exe` (`~12.5 MB`), memverifikasi **SHA-256**, lalu memperbarui `BalapLiarNative.asi` & `BalapLiarOnline.dll` saat klik **Main Online**.
+3. Klik **Update & Restart**: Launcher hanya mengunduh file `.exe` (`~12.8 MB`), memverifikasi **SHA-256**, lalu memperbarui `BalapLiarNative.asi` & `BalapLiarOnline.dll` saat klik **Main Online**.
 4. **Mod SunSet, konfigurasi, akun login, dan Save Game (`BLID-ONLINE-SAVE`) 100% aman dan tidak tersentuh.**
 
 ---
