@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701010006` · `12.4 MB` · Diperbarui `2027-01-01 00:09 WIB`)  
-> **SHA-256 Launcher:** `fe6ce70b115977e2731010fd8c19b5d2041b010572c4b7632b903172860b0a7b` (`fe6ce70b115977e2...`)  
-> **Catatan Update (ID):** Popup Anti-Cheat kini tampil murni di dalam game (DirectX 9, tanpa jendela OS baru) dan klik OK/ENTER langsung menutup game; ditambah Strict Game-Dir Module Whitelist (blokir RockportToolKit.asi, VerbleHack, MWHook, dan mod/ASI asing apa pun), deteksi POiZN/Racer_S/MegaTrainer, serta guard Flip/NoClip/Teleport.  
-> **Changelog (EN):** Pure in-game DirectX 9 Anti-Cheat modal (no external OS window) with instant game force-close on OK/ENTER; added strict game-directory module whitelist (blocks RockportToolKit.asi, VerbleHack, MWHook, and any unauthorized ASI/DLL), POiZN/Racer_S/MegaTrainer detection, and Flip/NoClip/Teleport guard.
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701012243` · `12.4 MB` · Diperbarui `2027-01-01 22:45 WIB`)  
+> **SHA-256 Launcher:** `6955d037821cc782e639b6671927084bb4207732bf75f6156bc9c5d30d29d83e` (`6955d037821cc782...`)  
+> **Catatan Update (ID):** Harga mobil kini 100% mengikuti server secara live (hook FECarRecord::GetCost 0x00581730 khusus Online + kolom edit Harga di Panel GM + sinkron ringan berbasis car_prices_rev, mencakup Car Lot, cek saldo, pembelian, dan harga jual balik 50%).  
+> **Changelog (EN):** Server-authoritative car prices synced live in Online mode (FECarRecord::GetCost 0x00581730 hook + GM Panel Price editor + lightweight car_prices_rev sync covering Car Lot display, affordability, purchase cost, and 50% sell value).
 
 ---
 
