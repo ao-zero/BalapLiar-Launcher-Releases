@@ -2,10 +2,10 @@
 
 Repositori rilis resmi untuk **Balap Liar Online Launcher** (Rust + Tauri v2) dan paket aset opsional **SunSet Mod** untuk **Need for Speed: Most Wanted Balap Liar Indonesia 1.3**.
 
-> **Build Terbaru:** `v0.1.0-alpha` (Build `202701012243` · `12.4 MB` · Diperbarui `2027-01-01 22:45 WIB`)  
-> **SHA-256 Launcher:** `6955d037821cc782e639b6671927084bb4207732bf75f6156bc9c5d30d29d83e` (`6955d037821cc782...`)  
-> **Catatan Update (ID):** Harga mobil kini 100% mengikuti server secara live (hook FECarRecord::GetCost 0x00581730 khusus Online + kolom edit Harga di Panel GM + sinkron ringan berbasis car_prices_rev, mencakup Car Lot, cek saldo, pembelian, dan harga jual balik 50%).  
-> **Changelog (EN):** Server-authoritative car prices synced live in Online mode (FECarRecord::GetCost 0x00581730 hook + GM Panel Price editor + lightweight car_prices_rev sync covering Car Lot display, affordability, purchase cost, and 50% sell value).
+> **Build Terbaru:** `v0.1.0-alpha` (Build `202701012259` · `12.4 MB` · Diperbarui `2027-01-01 23:02 WIB`)  
+> **SHA-256 Launcher:** `dc221f2ffd7b2e6c35751fa53f62e55aea417cc60ab7fb29cd8605549d669e9b` (`dc221f2ffd7b2e6c...`)  
+> **Catatan Update (ID):** Perbaikan parsing JSON /api/car_prices (spasi setelah titik dua pada " ok\:  
+> **Changelog (EN):** true) agar harga mobil dari Panel GM langsung tampil & aktif di Car Lot in-game. --changelog-en Fixed /api/car_prices JSON ok flag parsing (whitespace after colon) so GM Panel server car prices immediately apply in the in-game Car Lot.
 
 ---
 
